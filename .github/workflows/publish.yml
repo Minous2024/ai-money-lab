@@ -1,4 +1,3 @@
-
 name: AI MONEY LAB publisher
 
 on:
@@ -27,7 +26,7 @@ jobs:
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHANNEL: ${{ vars.TELEGRAM_CHANNEL || '@AI_Mone_Lab' }}
-          DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run || 'true' }}
+          DRY_RUN: ${{ github.event_name == 'schedule' && 'false' || (inputs.dry_run || 'true') }}
         run: python publisher.py
       - name: Save publication state
         if: ${{ success() && github.event_name == 'schedule' }}
