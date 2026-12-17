@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "ADK VPN Companion",
+  "version": "0.1.0",
+  "description": "Удобная панель для проверки IP и быстрого доступа к Proton VPN.",
+  "permissions": ["tabs"],
+  "host_permissions": ["https://api.ipify.org/*"],
+  "action": {
+    "default_title": "ADK VPN",
+    "default_popup": "popup.html"
+  }
+}
