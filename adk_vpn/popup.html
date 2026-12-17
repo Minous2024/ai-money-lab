@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ADK VPN</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <main class="panel">
+    <header>
+      <div class="mark">ADK</div>
+      <div><h1>ADK VPN</h1><p>VPN companion</p></div>
+      <span class="dot" id="statusDot"></span>
+    </header>
+    <section class="ip-card">
+      <span class="muted">Текущий внешний IP</span>
+      <strong id="ip">Проверяем…</strong>
+      <span id="statusText" class="muted">Проверка соединения</span>
+    </section>
+    <button id="refresh" class="secondary">Проверить IP</button>
+    <button id="openProton" class="primary">Открыть Proton VPN</button>
+    <p class="note">ADK VPN пока не создаёт VPN-туннель и не управляет Proton VPN. Защищённое соединение обеспечивает установленное расширение Proton VPN.</p>
+    <footer>ADK VPN · версия 0.1.0</footer>
+  </main>
+  <script src="popup.js"></script>
+</body>
+</html>
