@@ -1,0 +1,39 @@
+
+name: AI MONEY LAB publisher
+
+on:
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "true = test only; false = publish to Telegram"
+        required: true
+        default: "true"
+  schedule:
+    # Helsinki winter time (UTC+2): 09:00, 14:00, 19:00
+    - cron: "0 7,12,17 * * *"
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Publish scheduled post
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHANNEL: ${{ vars.TELEGRAM_CHANNEL || '@AI_Mone_Lab' }}
+          DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run || 'true' }}
+        run: python publisher.py
+      - name: Save publication state
+        if: ${{ success() && github.event_name == 'schedule' }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add state.json
+          git diff --cached --quiet || git commit -m "Update publisher state"
+          git push
