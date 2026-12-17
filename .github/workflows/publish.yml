@@ -8,11 +8,16 @@ on:
         required: true
         default: "true"
   schedule:
-    # Helsinki winter time (UTC+2): 09:00, 14:00, 19:00
-    - cron: "0 7,12,17 * * *"
+    # Run away from the top of the hour in both Helsinki winter and summer time.
+    # publisher.py checks Europe/Helsinki and publishes only at 09:00, 14:00, 19:00 local time.
+    - cron: "17 6,7,11,12,16,17 * * *"
 
 permissions:
   contents: write
+
+concurrency:
+  group: ai-money-lab-publisher
+  cancel-in-progress: false
 
 jobs:
   publish:
@@ -29,7 +34,7 @@ jobs:
           DRY_RUN: ${{ github.event_name == 'schedule' && 'false' || (inputs.dry_run || 'true') }}
         run: python publisher.py
       - name: Save publication state
-        if: ${{ success() && github.event_name == 'schedule' }}
+        if: ${{ success() && (github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.dry_run == 'false')) }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
