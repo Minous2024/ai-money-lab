@@ -42,24 +42,35 @@ def main():
         raise SystemExit("Missing TELEGRAM_BOT_TOKEN secret.")
 
     now = datetime.now(TZ)
-    slots = {9: "morning", 14: "afternoon", 19: "evening"}
-    slot = slots.get(now.hour)
-    if slot is None:
-        print(f"No scheduled post at {now:%H:%M} Helsinki time.")
-        return
-
     queue = load_json(QUEUE_FILE, [])
     state = load_json(STATE_FILE, {"posted": []})
     day_key = now.strftime("%Y-%m-%d")
-    post_key = f"{day_key}:{slot}"
+    manual_publish = os.environ.get("MANUAL_PUBLISH", "false").lower() == "true"
 
+    if manual_publish:
+        post = next(
+            (p for p in queue if f"{day_key}:{p.get('slot')}" not in state["posted"]),
+            None,
+        )
+        if not post:
+            print("No unpublished posts left in the queue for today.")
+            return
+        slot = post.get("slot")
+        print(f"Manual publish requested; sending the next queued post: {slot}.")
+    else:
+        slots = {9: "morning", 14: "afternoon", 19: "evening"}
+        slot = slots.get(now.hour)
+        if slot is None:
+            print(f"No scheduled post at {now:%H:%M} Helsinki time.")
+            return
+        post = next((p for p in queue if p.get("slot") == slot), None)
+        if not post:
+            print(f"No content configured for slot: {slot}")
+            return
+
+    post_key = f"{day_key}:{slot}"
     if post_key in state["posted"]:
         print(f"Already published: {post_key}")
-        return
-
-    post = next((p for p in queue if p.get("slot") == slot), None)
-    if not post:
-        print(f"No content configured for slot: {slot}")
         return
 
     message = post["text"]
