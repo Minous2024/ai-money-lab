@@ -34,7 +34,7 @@ jobs:
           python-version: "3.12"
       - name: Test or publish
         env:
-          TELEGRAM_BOT_TOKEN: ${{ secrets.ADK_TELEGRAM_BOT_TOKEN }}
-          TELEGRAM_CHANNEL: ${{ vars.ADK_TELEGRAM_CHANNEL }}
+          ADK_TELEGRAM_BOT_TOKEN: ${{ secrets.ADK_TELEGRAM_BOT_TOKEN }}
+          ADK_TELEGRAM_CHANNEL: ${{ vars.ADK_TELEGRAM_CHANNEL }}
           DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run || 'false' }}
         run: python adk_service/publisher.py
