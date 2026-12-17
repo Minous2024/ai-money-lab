@@ -1,0 +1,40 @@
+name: ADK service Telegram publisher
+
+on:
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "true = тест без публикации; false = отправить пост"
+        required: true
+        default: "true"
+        type: choice
+        options:
+          - "true"
+          - "false"
+  schedule:
+    # Krasnoyarsk time UTC+7: 09:00, 14:00, 19:00
+    - cron: "0 2,7,12 * * *"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: adk-service-publisher
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Test or publish
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHANNEL: ${{ vars.TELEGRAM_CHANNEL }}
+          DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run || 'false' }}
+        run: python adk_service/publisher.py
