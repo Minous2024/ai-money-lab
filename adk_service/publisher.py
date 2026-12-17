@@ -11,7 +11,7 @@ CONFIG = os.path.join(ROOT, "content.json")
 TZ = ZoneInfo("Asia/Krasnoyarsk")
 
 def telegram(method, payload):
-    token = os.environ["TELEGRAM_BOT_TOKEN"]
+    token = os.environ["ADK_TELEGRAM_BOT_TOKEN"]
     url = f"https://api.telegram.org/bot{token}/{method}"
     data = urllib.parse.urlencode(payload).encode()
     req = urllib.request.Request(url, data=data)
@@ -38,9 +38,9 @@ def main():
     posts = config["posts"]
     now = datetime.now(TZ)
     post = select_post(posts, now)
-    channel = os.environ.get("TELEGRAM_CHANNEL", "").strip()
+    channel = os.environ.get("ADK_TELEGRAM_CHANNEL", "").strip()
     if not channel:
-        raise RuntimeError("TELEGRAM_CHANNEL is not configured")
+        raise RuntimeError("ADK_TELEGRAM_CHANNEL is not configured")
     dry_run = "--dry-run" in sys.argv or os.environ.get("DRY_RUN", "false").lower() == "true"
     print(f"Local time: {now.isoformat()} | post type: {post['type']}")
     if dry_run:
