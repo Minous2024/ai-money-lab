@@ -82,5 +82,29 @@
   {
     "slot": "evening",
     "text": "<b>🧭 ИЗМЕРЯЙ РЕЗУЛЬТАТ | MEASURE RESULTS</b>\n\n🇷🇺 После внедрения ИИ сравни процесс «до» и «после»: время выполнения, количество ошибок и качество результата. Если метрики не улучшились, пересмотри задачу или настройку — автоматизация должна решать проблему, а не просто добавлять инструмент.\n\n🇬🇧 After introducing AI, compare the process before and after: completion time, error rate and output quality. If the metrics don’t improve, revisit the task or configuration. Automation should solve a problem, not just add another tool.\n\n#AI #Productivity #Automation"
+  },
+  {
+    "slot": "morning",
+    "text": "<b>💡 ЗАРАБОТОК С ИИ: НАЧНИ С ПРОБЛЕМЫ | AI INCOME</b>\n\n🇷🇺 Не ищи «волшебную нейросеть для заработка». Найди повторяющуюся задачу у конкретной аудитории: описания товаров, обработка заявок, перевод инструкций или подготовка FAQ. Сделай один небольшой образец, покажи потенциальным клиентам и спроси, полезен ли результат. Сначала проверяй спрос — потом трать время на упаковку услуги.\n\n🇬🇧 Don’t look for a “magic AI money-making tool.” Find a recurring problem for a specific audience: product descriptions, enquiry handling, instruction translation or FAQ creation. Build one small sample and ask potential customers whether it is useful. Validate demand before investing time in packaging the service.\n\n#AIMoney #Freelance #AIbusiness"
+  },
+  {
+    "slot": "morning",
+    "text": "<b>🧪 ИДЕЯ ДЛЯ ПЕРВОГО AI-ПРОЕКТА | FIRST AI PROJECT</b>\n\n🇷🇺 Выбери узкую нишу: например, мастерские, небольшие магазины или локальные сервисы. Собери 10 частых вопросов клиентов и подготовь черновик FAQ с помощью ИИ. Проверь ответы у владельца бизнеса. Такой конкретный результат легче оценить и продать, чем абстрактную «настройку ИИ».\n\n🇬🇧 Pick a narrow niche: repair shops, small retailers or local service providers. Collect ten common customer questions and draft an FAQ with AI. Have the business owner verify the answers. A concrete deliverable is easier to evaluate and sell than vague “AI setup.”\n\n#AIservices #SmallBusiness #SideHustle"
+  },
+  {
+    "slot": "afternoon",
+    "text": "<b>💰 МИКРОУСЛУГА ЗА ВЫХОДНЫЕ | WEEKEND MICRO-SERVICE</b>\n\n🇷🇺 Пример услуги: превратить длинное описание компании в комплект материалов — короткий текст для сайта, 5 публикаций и ответы на 5 частых вопросов. Согласуй объём, сроки и число правок заранее. Не копируй чужие тексты и не обещай рост продаж: продавай понятный объём работы.\n\n🇬🇧 Example service: turn a long company description into a small content pack — a short website intro, five social posts and answers to five FAQs. Agree on scope, delivery time and revisions upfront. Don’t copy others’ work or promise sales growth; sell a clearly defined deliverable.\n\n#Freelancing #AIMoneyLab #ContentBusiness"
+  },
+  {
+    "slot": "afternoon",
+    "text": "<b>🛒 ПРОВЕРЬ ИДЕЮ ЦИФРОВОГО ПРОДУКТА | DIGITAL PRODUCT</b>\n\n🇷🇺 Шаблон, чек-лист или мини-инструкция могут стать цифровым продуктом, если решают конкретную задачу. До создания проверь спрос: изучи вопросы в тематических сообществах, поговори с потенциальными покупателями и предложи бесплатный фрагмент. Не создавай большой курс, пока не увидел реальный интерес.\n\n🇬🇧 A template, checklist or short guide can become a digital product if it solves a specific problem. Validate demand first: study questions in relevant communities, talk to potential buyers and offer a free sample. Don’t build a large course before seeing genuine interest.\n\n#DigitalProducts #OnlineBusiness #AItools"
+  },
+  {
+    "slot": "evening",
+    "text": "<b>🤖 АВТОМАТИЗАЦИЯ КАК УСЛУГА | AUTOMATION AS A SERVICE</b>\n\n🇷🇺 Малому бизнесу часто полезна простая цепочка: заявка из формы → таблица → уведомление менеджеру. Собери демонстрацию на тестовых данных, добавь обработку ошибок и объясни, кто будет поддерживать сценарий. Начинай с одного процесса и фиксированной стоимости за согласованный объём.\n\n🇬🇧 Small businesses may benefit from a simple flow: web enquiry → spreadsheet → manager notification. Build a demo with test data, handle errors and explain who will maintain it. Start with one process and a fixed price for an agreed scope.\n\n#NoCode #Automation #AIBusiness"
+  },
+  {
+    "slot": "evening",
+    "text": "<b>📊 КАК ПОНЯТЬ, ЧТО УСЛУГА НУЖНА | VALIDATE YOUR OFFER</b>\n\n🇷🇺 Перед запуском услуги поговори хотя бы с несколькими потенциальными клиентами. Спроси, как они решают задачу сейчас, что занимает больше всего времени и за какой результат готовы платить. Запиши ответы дословно. Реальные формулировки клиентов помогут сделать предложение понятным.\n\n🇬🇧 Before launching a service, speak with several potential customers. Ask how they solve the problem today, what takes the most time and what outcome they might pay for. Record their wording. Real customer language helps make your offer clear.\n\n#MarketResearch #Freelance #BuildInPublic"
   }
 ]
