@@ -1,14 +1,82 @@
 [
   {
     "slot": "morning",
-    "text": "<b>🤖 AI TOOL OF THE DAY | ИНСТРУМЕНТ ДНЯ</b>\n\n🇷🇺 Начни с одной простой привычки: используй ИИ, чтобы превратить длинную задачу в короткий план действий. Попроси нейросеть выделить этапы, сроки и первый конкретный шаг. Всегда проверяй важные факты.\n\n🇬🇧 Start with one simple habit: use AI to turn a large task into a clear action plan. Ask it to list steps, deadlines and the first practical action. Always verify important facts.\n\n#AI #Productivity #ИскусственныйИнтеллект"
+    "text": "<b>🧠 AI ПРИЁМ ДНЯ | AI TIP</b>\\n\\n🇷🇺 Не проси ИИ сразу «сделать всё». Дай ему роль, цель, исходные данные и формат результата. Например: «Ты редактор. Сократи этот текст до 5 пунктов, сохранив факты». Чем яснее задача, тем полезнее ответ.\n\n🇬🇧 Don’t ask AI to “do everything” at once. Give it a role, goal, context and output format. For example: “You are an editor. Condense this text into five bullets without changing the facts.” Clearer instructions produce more useful results.\n\n#AI #Prompting #ИскусственныйИнтеллект"
+  },
+  {
+    "slot": "morning",
+    "text": "<b>🔎 ПРОВЕРЯЙ ОТВЕТЫ | VERIFY AI</b>\\n\\n🇷🇺 Полезное правило: используй ИИ для черновика, структуры и идей, но проверяй цифры, даты, ссылки и важные утверждения по первоисточникам. Уверенный тон нейросети ещё не означает, что ответ верный.\n\n🇬🇧 A useful rule: use AI for drafts, structure and ideas, but verify figures, dates, links and important claims against primary sources. A confident AI tone does not guarantee accuracy.\n\n#AIsafety #Research #Технологии"
+  },
+  {
+    "slot": "morning",
+    "text": "<b>⚡ МИНУТА ПРОДУКТИВНОСТИ | PRODUCTIVITY</b>\\n\\n🇷🇺 Попробуй короткий рабочий процесс: вставь список задач в ИИ, попроси разделить их на «срочно», «важно» и «можно отложить», затем выбери одно действие на ближайшие 15 минут. ИИ помогает навести порядок, решение остаётся за тобой.\n\n🇬🇧 Try this quick workflow: paste your task list into AI, ask it to sort items into urgent, important and deferrable, then choose one action for the next 15 minutes. AI can organize the work; the decision stays yours.\n\n#Productivity #AItools #Работа"
+  },
+  {
+    "slot": "morning",
+    "text": "<b>📝 ИИ ДЛЯ ТЕКСТОВ | AI WRITING</b>\\n\\n🇷🇺 Чтобы получить хороший текст, сначала попроси ИИ задать тебе 3–5 уточняющих вопросов об аудитории, цели и стиле. Это часто эффективнее, чем просить написать публикацию с нуля без контекста.\n\n🇬🇧 To get better writing, first ask AI to ask you three to five questions about the audience, goal and tone. This is often more effective than requesting a post from scratch with no context.\n\n#ContentCreation #AI #Контент"
+  },
+  {
+    "slot": "morning",
+    "text": "<b>📚 УЧИСЬ С ИИ | LEARN WITH AI</b>\\n\\n🇷🇺 Попроси ИИ объяснить сложную тему на простом примере, затем придумать пять вопросов для самопроверки. Если ошибся — попроси объяснить именно ошибку, а не просто показать правильный ответ.\n\n🇬🇧 Ask AI to explain a difficult topic with a simple example, then create five quiz questions. If you get one wrong, ask it to explain the mistake rather than simply reveal the correct answer.\n\n#Learning #AIeducation #Обучение"
+  },
+  {
+    "slot": "morning",
+    "text": "<b>🧩 РАЗБЕЙ ЗАДАЧУ | BREAK IT DOWN</b>\\n\\n🇷🇺 Большую задачу проще начать, если попросить ИИ разбить её на шаги длительностью 10–30 минут и обозначить, что понадобится для каждого шага. Начни с самого маленького выполнимого действия.\n\n🇬🇧 Large tasks are easier to start when you ask AI to split them into 10–30 minute steps and list what each step requires. Begin with the smallest actionable task.\n\n#Workflow #Productivity #AI"
+  },
+  {
+    "slot": "morning",
+    "text": "<b>🌍 ИИ И ЯЗЫКИ | AI & LANGUAGES</b>\\n\\n🇷🇺 Используй ИИ как разговорного партнёра: попроси вести диалог на изучаемом языке, исправлять ошибки и объяснять исправления коротко. Выбери бытовую ситуацию — заказ еды, поездка или знакомство.\n\n🇬🇧 Use AI as a conversation partner: ask it to chat in your target language, correct mistakes and briefly explain each correction. Choose a real-life scenario such as ordering food, travelling or meeting someone.\n\n#Languages #AItools #Education"
   },
   {
     "slot": "afternoon",
-    "text": "<b>💡 AI INCOME IDEA | ИДЕЯ ЗАРАБОТКА</b>\n\n🇷🇺 Идея для эксперимента: помогать небольшим компаниям готовить описания товаров, FAQ и публикации для соцсетей с помощью ИИ. Начни с одного демонстрационного примера, согласуй качество с клиентом и не обещай гарантированный рост продаж.\n\n🇬🇧 An experiment to try: help small businesses draft product descriptions, FAQs and social posts with AI. Start with one sample, agree on quality with the client, and never promise guaranteed sales growth.\n\n#AIBusiness #Freelance #Заработок"
+    "text": "<b>💼 ИДЕЯ УСЛУГИ | SERVICE IDEA</b>\\n\\n🇷🇺 Небольшой бизнес может нуждаться в понятных карточках товаров, ответах на частые вопросы и описаниях услуг. Предложи один тестовый пакет из нескольких материалов, заранее согласуй объём и критерии качества. Не обещай клиенту гарантированных продаж.\n\n🇬🇧 Small businesses may need clearer product listings, FAQ answers and service descriptions. Offer a small sample package, agree on scope and quality criteria in advance, and never promise guaranteed sales.\n\n#AIBusiness #Freelance #Бизнес"
+  },
+  {
+    "slot": "afternoon",
+    "text": "<b>🛍️ КАРТОЧКИ ТОВАРОВ | PRODUCT LISTINGS</b>\\n\\n🇷🇺 Практический эксперимент: возьми публичное описание товара и попроси ИИ подготовить короткий заголовок, список преимуществ и FAQ. Сверь каждую характеристику с данными продавца — нельзя придумывать свойства товара.\n\n🇬🇧 A practical experiment: take a public product description and ask AI for a concise title, benefit bullets and FAQ. Verify every specification against the seller’s information; never invent product features.\n\n#Ecommerce #AI #ОнлайнТорговля"
+  },
+  {
+    "slot": "afternoon",
+    "text": "<b>🎬 КОНТЕНТ-ПАКЕТ | CONTENT PACKAGE</b>\\n\\n🇷🇺 Из одной темы можно подготовить серию материалов: короткий пост, сценарий 30-секундного видео, FAQ и письмо клиентам. Сначала проверь факты, затем адаптируй стиль под каждую площадку.\n\n🇬🇧 One topic can become several assets: a short post, a 30-second video script, an FAQ and a customer email. Verify the facts first, then adapt the tone to each platform.\n\n#ContentMarketing #AItools #Маркетинг"
+  },
+  {
+    "slot": "afternoon",
+    "text": "<b>📊 АНАЛИЗ ОТЗЫВОВ | REVIEW ANALYSIS</b>\\n\\n🇷🇺 Если у компании есть отзывы клиентов, ИИ может сгруппировать повторяющиеся темы: качество, сроки, сервис и цена. Удали персональные данные перед загрузкой и проверь выводы по исходным отзывам.\n\n🇬🇧 If a business has customer reviews, AI can group recurring themes such as quality, delivery time, service and price. Remove personal data before uploading and verify conclusions against the original reviews.\n\n#CustomerExperience #AI #Аналитика"
+  },
+  {
+    "slot": "afternoon",
+    "text": "<b>🧑‍💻 МИКРОУСЛУГА | MICRO-SERVICE</b>\\n\\n🇷🇺 Идея для первого заказа: оформить FAQ для сайта или маркетплейса. Собери вопросы клиента, подготовь ответы с помощью ИИ, затем проверь точность у владельца бизнеса. Продавай конкретный результат, а не абстрактное «использование нейросетей».\n\n🇬🇧 A possible first freelance offer: create an FAQ for a website or marketplace. Collect the client’s questions, draft answers with AI, then have the business owner verify accuracy. Sell a clear deliverable, not vague “AI services”.\n\n#Freelance #AIBusiness #Услуги"
+  },
+  {
+    "slot": "afternoon",
+    "text": "<b>📨 ПИСЬМА БЕЗ РУТИНЫ | EMAIL WORKFLOW</b>\\n\\n🇷🇺 ИИ может подготовить черновики типовых писем: подтверждение заявки, напоминание или ответ на частый вопрос. Перед отправкой проверь имя, детали заказа и обещанные сроки — персональные сообщения требуют контроля.\n\n🇬🇧 AI can draft routine emails such as enquiry confirmations, reminders and answers to common questions. Before sending, check names, order details and promised dates; personal messages still need human review.\n\n#Automation #CustomerService #ИИ"
+  },
+  {
+    "slot": "afternoon",
+    "text": "<b>🧪 ПРОВЕРЬ СПРОС | VALIDATE DEMAND</b>\\n\\n🇷🇺 Прежде чем создавать большой продукт с ИИ, поговори с потенциальными клиентами. Узнай, какую повторяющуюся задачу они хотят решить, как справляются сейчас и за что готовы платить. Сначала подтверждай спрос, потом строй решение.\n\n🇬🇧 Before building a large AI product, talk to potential customers. Find out which recurring problem they need solved, how they handle it today and what they might pay for. Validate demand before building.\n\n#Startup #MarketResearch #Бизнес"
   },
   {
     "slot": "evening",
-    "text": "<b>⚙️ AUTOMATION TIP | СОВЕТ ПО АВТОМАТИЗАЦИИ</b>\n\n🇷🇺 Простая автоматизация начинается с повторяющейся задачи. Запиши процесс, отметь шаги, которые не требуют решения человека, и автоматизируй только их. Оставь проверку перед отправкой важных сообщений и документов.\n\n🇬🇧 Good automation starts with a repetitive task. Write down the process, identify steps that do not need human judgment, and automate only those. Keep a review step before sending important messages or documents.\n\n#Automation #Technology #Автоматизация"
+    "text": "<b>⚙️ АВТОМАТИЗАЦИЯ | AUTOMATION</b>\\n\\n🇷🇺 Начни автоматизацию с простого процесса: получение заявки → запись в таблицу → уведомление ответственному. Добавь проверку обязательных полей и тестируй на вымышленных данных до запуска на реальных клиентах.\n\n🇬🇧 Start automation with a simple flow: receive an enquiry → save it to a spreadsheet → notify the responsible person. Add required-field checks and test with sample data before using real customer information.\n\n#Automation #NoCode #Автоматизация"
+  },
+  {
+    "slot": "evening",
+    "text": "<b>🔐 БЕЗОПАСНОСТЬ ИИ | AI SECURITY</b>\\n\\n🇷🇺 Не вставляй в публичные ИИ-сервисы пароли, ключи API, платёжные данные и конфиденциальные документы. Для рабочих задач используй разрешённые корпоративные инструменты и минимально необходимый объём информации.\n\n🇬🇧 Don’t paste passwords, API keys, payment details or confidential documents into public AI services. For work, use approved business tools and share only the minimum information required.\n\n#CyberSecurity #AI #Безопасность"
+  },
+  {
+    "slot": "evening",
+    "text": "<b>🔁 ОДНА ЗАДАЧА — ОДИН СЦЕНАРИЙ | ONE WORKFLOW</b>\\n\\n🇷🇺 Выбери одну повторяющуюся задачу, опиши входные данные и желаемый результат, затем создай простой сценарий автоматизации. Измерь, сколько времени он экономит, и только после этого добавляй новые функции.\n\n🇬🇧 Choose one repetitive task, define its inputs and desired output, then build a simple automation. Measure the time it saves before adding more features.\n\n#Workflow #Automation #Технологии"
+  },
+  {
+    "slot": "evening",
+    "text": "<b>🗂️ ПОРЯДОК В ЗНАНИЯХ | KNOWLEDGE MANAGEMENT</b>\\n\\n🇷🇺 Сохраняй полезные ответы ИИ не в бесконечном чате, а в базе знаний: тема, проверенный вывод, источник и дата проверки. Так проще обновлять информацию и не принимать старый ответ за актуальный.\n\n🇬🇧 Don’t leave useful AI answers buried in endless chats. Store them in a knowledge base with the topic, verified conclusion, source and review date. This makes updates easier and prevents outdated answers from being treated as current.\n\n#KnowledgeManagement #AI #Продуктивность"
+  },
+  {
+    "slot": "evening",
+    "text": "<b>🧰 ПРОВЕРКА АВТОМАТИЗАЦИИ | TEST YOUR FLOW</b>\\n\\n🇷🇺 Перед запуском автоматизации проверь три сценария: корректные данные, пропущенное обязательное поле и временный сбой сервиса. Убедись, что ошибка не приводит к потере заявки и что ответственный получает уведомление.\n\n🇬🇧 Before launching an automation, test three cases: valid data, a missing required field and a temporary service failure. Make sure errors don’t lose enquiries and that the responsible person is notified.\n\n#AutomationTesting #AItools #Разработка"
+  },
+  {
+    "slot": "evening",
+    "text": "<b>📈 МАЛЕНЬКИЕ УЛУЧШЕНИЯ | SMALL IMPROVEMENTS</b>\\n\\n🇷🇺 Не автоматизируй хаос. Сначала убери лишние шаги в процессе вручную, договорись о едином формате данных и назначь ответственного. Только затем подключай инструменты автоматизации.\n\n🇬🇧 Don’t automate chaos. First remove unnecessary manual steps, agree on a consistent data format and assign an owner. Only then connect automation tools.\n\n#ProcessImprovement #Automation #Бизнес"
   }
 ]
