@@ -78,5 +78,9 @@
   {
     "slot": "evening",
     "text": "<b>📈 МАЛЕНЬКИЕ УЛУЧШЕНИЯ | SMALL IMPROVEMENTS</b>\\n\\n🇷🇺 Не автоматизируй хаос. Сначала убери лишние шаги в процессе вручную, договорись о едином формате данных и назначь ответственного. Только затем подключай инструменты автоматизации.\n\n🇬🇧 Don’t automate chaos. First remove unnecessary manual steps, agree on a consistent data format and assign an owner. Only then connect automation tools.\n\n#ProcessImprovement #Automation #Бизнес"
+  },
+  {
+    "slot": "evening",
+    "text": "<b>🧭 ИЗМЕРЯЙ РЕЗУЛЬТАТ | MEASURE RESULTS</b>\n\n🇷🇺 После внедрения ИИ сравни процесс «до» и «после»: время выполнения, количество ошибок и качество результата. Если метрики не улучшились, пересмотри задачу или настройку — автоматизация должна решать проблему, а не просто добавлять инструмент.\n\n🇬🇧 After introducing AI, compare the process before and after: completion time, error rate and output quality. If the metrics don’t improve, revisit the task or configuration. Automation should solve a problem, not just add another tool.\n\n#AI #Productivity #Automation"
   }
 ]
